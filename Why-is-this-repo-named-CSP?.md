@@ -1,2 +1,0 @@
-In my initial plans, this repo should cover a lot of topics about communications and signal processing (CSP).
-However, this initiative have not be developed anyone except me and therefore I restricted the topics by MIMO thematic. And the name of this repo is the same as in beginning to avoid problems with hyperlinks.
